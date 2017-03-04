@@ -11,39 +11,39 @@ Here's how to update the CMS to use the 2016 Federal Poverty Guidelines.
 * Use copy-and-paste to replace the existing text with the following
 for programs in the lower 48 states:
 
-0 | 4160  
-1 | 11880  
-2 | 16020  
-3 | 20160  
-4 | 24300  
-5 | 28440  
-6 | 32580  
-7 | 36730  
-8 | 40890  
+0 | 4180
+1 | 12060
+2 | 16240
+3 | 20420
+4 | 24600
+5 | 28780
+6 | 32960
+7 | 37140
+8 | 41320  
 
 .. or use the following for programs in Alaska:
 
-0 | 5200  
-1 | 14840  
-2 | 20020  
-3 | 25200  
-4 | 30380  
-5 | 35560  
-6 | 40740  
-7 | 45920  
-8 | 51120  
+0 | 5230  
+1 | 15060  
+2 | 20290  
+3 | 25520  
+4 | 30750  
+5 | 35980  
+6 | 41210  
+7 | 46440  
+8 | 51670  
 
 .. or use the following for programs in American Samoa:
 
-0 | 4780  
-1 | 13670  
-2 | 18430  
-3 | 23190  
-4 | 27950  
-5 | 32710  
-6 | 37470  
-7 | 42230  
-8 | 47010  
+0 | 4810  
+1 | 13860  
+2 | 18670  
+3 | 23480  
+4 | 28290  
+5 | 33100  
+6 | 37910  
+7 | 42720  
+8 | 47530  
 
 * Click "Save".
 
