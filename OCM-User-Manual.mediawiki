@@ -4,7 +4,7 @@ OCM (formerly Pika CMS) is a web application that allows not-for-profit legal fi
 
 - [[Beginning a Pika Session]]<br>
 - [[Setting Personal Preferences in Pika]]<br>
-- [[Starting an Intake]]<br>
+- [[Starting a New Client Intake]]<br>
 - [[Duplicate Intakes]]<br>
 - [[Assigning an Advocate]]<br>
 - [[Reviewing a New Intake]]<br>
