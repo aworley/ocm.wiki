@@ -25,7 +25,7 @@ OCM (formerly Pika CMS) is a web application that allows not-for-profit legal fi
 - [[How to Set Up a New User Account]]<br>
 - [[Merging Duplicate Contacts]]<br>
 - [[Editing Menus]]<br>
-- [[Glossary of Terms for Reports]]
+- [[Pika Reports Explained]]
 
 
 [[Category:User's Manual]]
