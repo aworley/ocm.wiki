@@ -23,7 +23,7 @@ for programs in the lower 48 states:
 
 .. or use the following for programs in Alaska:
 
-0 | 5530
+0 | 5530  
 1 | 15600  
 2 | 21130  
 3 | 26660  
@@ -35,10 +35,10 @@ for programs in the lower 48 states:
 
 .. or use the following for programs in American Samoa:
 
-0 | 5080
-1 | 14380
-2 | 19460
-3 | 24540
+0 | 5080   
+1 | 14380   
+2 | 19460   
+3 | 24540   
 4 | 29620  
 5 | 34700  
 6 | 39780  
